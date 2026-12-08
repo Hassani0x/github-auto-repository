@@ -1,1 +1,2 @@
 # Daily activity marker, toggled by the workflow.
+activity: 2026-12-08T12:09:34Z
